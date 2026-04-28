@@ -1,20 +1,15 @@
-# Elite Go Systems Architect Course
+# Level 9: Generics
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+### 📝 Recap
+The Transmuter's Forge! Learn Go Generics (Go 1.18+) by building a generic Set.
 
-## Prerequisites
-- **Go**: Version 1.22 or higher installed (`go version`)
-- **Git**: Installed and configured
+### ⌨️ Syntax Help
+`func Name[T comparable](v T)` – `[T comparable]` is a type parameter with a constraint.
 
-## How to Start
-1. Checkout the first module branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Read the `README.md` in that branch to begin the first assignment.
+### 📚 Best Resources
+- [Go Blog: An Introduction to Generics](https://go.dev/blog/intro-generics)
+- [Go by Example: Generics](https://gobyexample.com/generics)
+
+## Instructions
+1. Implement `NewSet[T comparable]()`.
+2. `go test -v .`
