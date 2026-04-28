@@ -1,20 +1,16 @@
-# Elite Go Systems Architect Course
+# Level 19: Template & Iterator
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+### 📝 Recap
+The Ancient Ritual! Use Template Method for algorithm skeletons and Iterator for traversal.
 
-## Prerequisites
-- **Go**: Version 1.22 or higher installed (`go version`)
-- **Git**: Installed and configured
+### ⌨️ Syntax Help
+Template method in Go is usually a function taking an interface.
 
-## How to Start
-1. Checkout the first module branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Read the `README.md` in that branch to begin the first assignment.
+### 📚 Best Resources
+- [Refactoring.guru: Template Method in Go](https://refactoring.guru/design-patterns/template-method/go/example)
+- [Refactoring.guru: Iterator in Go](https://refactoring.guru/design-patterns/iterator/go/example)
+
+## Instructions
+1. Implement `ExecuteWork` template logic.
+2. Implement `Group` iterator.
+3. `go test -v .`
