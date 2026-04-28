@@ -1,20 +1,16 @@
-# Elite Go Systems Architect Course
+# Level 2: Table-Driven Tests
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+### 📝 Recap
+The Glitch Golem approaches! You must handle overflow and use table-driven tests for multiple scenarios.
 
-## Prerequisites
-- **Go**: Version 1.22 or higher installed (`go version`)
-- **Git**: Installed and configured
+### ⌨️ Syntax Help
+Use a slice of structs for tables: `tests := []struct{ a, b int; want int }{ {1, 2, 3} }`.
 
-## How to Start
-1. Checkout the first module branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Read the `README.md` in that branch to begin the first assignment.
+### 📚 Best Resources
+- [Go Wiki: TableDrivenTests](https://github.com/golang/go/wiki/TableDrivenTests)
+- [Learn Go with Tests: Integers](https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/integers)
+
+## Instructions
+1. Open `assignment.go`.
+2. Implement `SafeAdd(a, b int32) (int32, error)`.
+3. `go test -v .`
