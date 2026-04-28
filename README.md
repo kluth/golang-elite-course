@@ -1,20 +1,15 @@
-# Elite Go Systems Architect Course
+# Level 6: Interfaces
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+### 📝 Recap
+The Monolithic Hydra! Use interfaces to define behavior implicitly.
 
-## Prerequisites
-- **Go**: Version 1.22 or higher installed (`go version`)
-- **Git**: Installed and configured
+### ⌨️ Syntax Help
+`type Name interface { Method() }`. Any struct with `Method()` satisfies it.
 
-## How to Start
-1. Checkout the first module branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Read the `README.md` in that branch to begin the first assignment.
+### 📚 Best Resources
+- [Effective Go: Interfaces](https://golang.org/doc/effective_go#interfaces)
+- [Learn Go with Tests: Mocking](https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/mocking)
+
+## Instructions
+1. Implement `Notifier` interface for `EmailSender`.
+2. `go test -v .`
