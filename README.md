@@ -1,20 +1,15 @@
-# Elite Go Systems Architect Course
+# Level 4: Slices & Memory
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+### 📝 Recap
+The Echo-Blade must be cloned! Slices share the same backing array unless copied.
 
-## Prerequisites
-- **Go**: Version 1.22 or higher installed (`go version`)
-- **Git**: Installed and configured
+### ⌨️ Syntax Help
+`copy(dst, src)` copies elements. `make([]T, len, cap)` allocates a slice.
 
-## How to Start
-1. Checkout the first module branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Read the `README.md` in that branch to begin the first assignment.
+### 📚 Best Resources
+- [Go Blog: Slices Internals](https://blog.golang.org/slices-intro)
+- [Go by Example: Slices](https://gobyexample.com/slices)
+
+## Instructions
+1. Implement `CloneAndModify` using `copy()`.
+2. `go test -v .`
