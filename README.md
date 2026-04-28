@@ -1,20 +1,16 @@
-# Elite Go Systems Architect Course
+# Level 1: TDD Basics
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+### 📝 Recap
+Welcome to the Forge of Arithmos! Your goal is to write a simple addition function following TDD principles.
 
-## Prerequisites
-- **Go**: Version 1.22 or higher installed (`go version`)
-- **Git**: Installed and configured
+### ⌨️ Syntax Help
+`func Name(a, b int) int { return a + b }` defines a function with two integer parameters and an integer return type.
 
-## How to Start
-1. Checkout the first module branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Read the `README.md` in that branch to begin the first assignment.
+### 📚 Best Resources
+- [Go by Example: Functions](https://gobyexample.com/functions)
+- [Learn Go with Tests: Hello World](https://quii.gitbook.io/learn-go-with-tests/go-fundamentals/hello-world)
+
+## Instructions
+1. Open `assignment.go`.
+2. Write `Add(a, b int) int`.
+3. `go test -v .`
