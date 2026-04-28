@@ -1,20 +1,15 @@
-# Elite Go Systems Architect Course
+# Level 5: Maps & Comma-Ok
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+### 📝 Recap
+Zil-Gath hides in the Map! Learn to distinguish between a missing key and a zero-value.
 
-## Prerequisites
-- **Go**: Version 1.22 or higher installed (`go version`)
-- **Git**: Installed and configured
+### ⌨️ Syntax Help
+`val, ok := m[key]` – `ok` is true if the key exists.
 
-## How to Start
-1. Checkout the first module branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Read the `README.md` in that branch to begin the first assignment.
+### 📚 Best Resources
+- [Go Blog: Go maps in action](https://blog.golang.org/maps)
+- [Go by Example: Maps](https://gobyexample.com/maps)
+
+## Instructions
+1. Implement `LookupSafe` using `v, ok := map[k]`.
+2. `go test -v .`
