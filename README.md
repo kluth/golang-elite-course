@@ -1,20 +1,16 @@
-# Elite Go Systems Architect Course
+# Level 12: Factory & Builder
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+### 📝 Recap
+The Master Architect! Decouple creation logic and manage complex objects.
 
-## Prerequisites
-- **Go**: Version 1.22 or higher installed (`go version`)
-- **Git**: Installed and configured
+### ⌨️ Syntax Help
+Builder pattern often uses 'fluent' interface: `return b` from methods.
 
-## How to Start
-1. Checkout the first module branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Read the `README.md` in that branch to begin the first assignment.
+### 📚 Best Resources
+- [Refactoring.guru: Factory Method in Go](https://refactoring.guru/design-patterns/factory-method/go/example)
+- [Refactoring.guru: Builder in Go](https://refactoring.guru/design-patterns/builder/go/example)
+
+## Instructions
+1. Implement `ProductFactory`.
+2. Implement `CarBuilder`.
+3. `go test -v .`
