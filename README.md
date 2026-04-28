@@ -1,20 +1,16 @@
-# Elite Go Systems Architect Course
+# Level 20: Visitor & Flyweight
 
-## 🌍 Available Languages
-- 🇬🇧 [English](https://github.com/kluth/golang-elite-course)
-- 🇩🇪 [Deutsch](https://github.com/kluth/golang-elite-course-de)
-- 🇳🇱 [Nederlands](https://github.com/kluth/golang-elite-course-nl)
-- 🇮🇹 [Italiano](https://github.com/kluth/golang-elite-course-it)
-- 🇸🇪 [Svenska](https://github.com/kluth/golang-elite-course-sv)
-- 🇹🇷 [Türkçe](https://github.com/kluth/golang-elite-course-tr)
+### 📝 Recap
+The Shared Alchemist! Learn to add operations via Visitor and save memory with Flyweight.
 
-## Prerequisites
-- **Go**: Version 1.22 or higher installed (`go version`)
-- **Git**: Installed and configured
+### ⌨️ Syntax Help
+Flyweight pattern uses a `map` to cache and share heavy objects.
 
-## How to Start
-1. Checkout the first module branch:
-   ```bash
-   git checkout e1973dc3e7dc82e3
-   ```
-2. Read the `README.md` in that branch to begin the first assignment.
+### 📚 Best Resources
+- [Refactoring.guru: Visitor in Go](https://refactoring.guru/design-patterns/visitor/go/example)
+- [Refactoring.guru: Flyweight in Go](https://refactoring.guru/design-patterns/flyweight/go/example)
+
+## Instructions
+1. Implement `Circle` accept.
+2. Implement `GetTreeType` flyweight.
+3. `go test -v .`
